@@ -1,8 +1,8 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
-  "productName": "VODKA",
+  "productName": "Ahmadinejad",
   "version": "0.7.6",
-  "identifier": "app.skuza.vodka",
+  "identifier": "app.mobinsadegpour.ahmadinejad",
   "build": {
     "beforeDevCommand": "pnpm dev",
     "devUrl": "http://127.0.0.1:1420",
@@ -13,7 +13,7 @@
     "windows": [{
       "label": "main",
       "create": false,
-      "title": "VODKA",
+      "title": "Ahmadinejad",
       "decorations": false,
       "width": 1040,
       "height": 700,

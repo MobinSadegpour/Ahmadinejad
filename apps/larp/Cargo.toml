@@ -8,7 +8,7 @@ license.workspace = true
 publish.workspace = true
 
 [[bin]]
-name = "vodka"
+name = "ahmadinejad"
 path = "src/main.rs"
 
 [dependencies]
