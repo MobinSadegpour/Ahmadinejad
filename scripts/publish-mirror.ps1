@@ -5,7 +5,7 @@ Copies a GitHub release of Ahmadinejad to the git.gtahub.st mirror (Forgejo), wh
 .DESCRIPTION
 Pushes main and all tags to https://git.gtahub.st/skuza/vodka, creates the release for -Tag with the
 GitHub release's title and notes (unless it exists), and uploads ahmadinejad-win64.zip and SHA256SUMS.txt
-from -Dist. Ahmadinejad-Setup.exe and vodka-linux-x86_64.tar.gz are included when listed in SHA256SUMS.txt.
+from -Dist. Ahmadinejad-Setup.exe and ahmadinejad-linux-x86_64.tar.gz are included when listed in SHA256SUMS.txt.
 Each artifact is checked against its own checksum before anything is uploaded.
 
 The token is read from the file named by -TokenFile or from $env:GTAHUB_TOKEN. It needs the scopes
@@ -32,7 +32,7 @@ $ErrorActionPreference = 'Stop'
 $sums = Join-Path $Dist 'SHA256SUMS.txt'
 $lines = @(Get-Content -LiteralPath $sums)
 $assets = @()
-foreach ($name in 'ahmadinejad-win64.zip', 'Ahmadinejad-Setup.exe', 'vodka-linux-x86_64.tar.gz') {
+foreach ($name in 'ahmadinejad-win64.zip', 'Ahmadinejad-Setup.exe', 'ahmadinejad-linux-x86_64.tar.gz') {
     $escaped = [regex]::Escape($name)
     $entries = @($lines -cmatch "(^|[ \t])\*?$escaped[ \t]*$")
     if ($entries.Count -eq 0 -and $name -ne 'ahmadinejad-win64.zip') { continue }
