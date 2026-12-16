@@ -33,7 +33,7 @@ export default {
   "That is the launcher itself. Check the VODKA core in Settings → Folders.": "您選到的是啟動器本身。請在「設定 → 資料夾」中檢查 VODKA 核心。",
   "The selected core differs from this installation. Select {0}.": "所選核心與目前安裝的版本不符。請選擇 {0}。",
   "Warning: found {0} foreign file(s) in shader-replace{1} — foreign shader packs can cause missing pipelines or a black 3D world. Open System → Remove foreign shaders to clean it.": "警告：在 shader-replace{1} 中發現 {0} 個外來檔案。外來著色器套件可能導致管線缺失或 3D 場景一片漆黑。請前往「系統 → 移除外來著色器」清理。",
-  "Balanced requires a newer Ahmadinejad core. Update or choose Fast or Full.": "「平衡」需要較新版的 VODKA 核心。請更新核心，或選擇「快速」或「完整」。",
+  "Balanced requires a newer Ahmadinejad core. Update or choose Fast or Full.": "「平衡」需要較新版的 Ahmadinejad 核心。請更新核心，或選擇「快速」或「完整」。",
   "Check available RAM and swap in System.": "請在「系統」中檢查可用記憶體和交換空間。",
   "Check files and paths without starting the game or downloading anything.": "檢查檔案和路徑，不會啟動遊戲或下載任何內容。",
   "Check setup": "檢查設定",
